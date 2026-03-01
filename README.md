@@ -33,3 +33,13 @@ Downloads the currently active sheet (tab) of a Google Spreadsheet as an `.xlsx`
 **Usage:** Navigate to a Google Sheets tab you want to download, then click the bookmarklet. The `.xlsx` file will download automatically.
 
 **[Bookmarklet](bookmarklets/gsheet-download/source.min.js)** · **[Source](bookmarklets/gsheet-download/source.js)**
+
+---
+
+### 2. linkedin-bulk-unfollow — Bulk Unfollow on LinkedIn
+
+Automatically unfollows everyone you're following from your LinkedIn Followers page. Useful for cleaning up auto-follows that happen when you accept connection requests, without affecting your explicit follows.
+
+**Usage:** Go to your [LinkedIn Followers page](https://www.linkedin.com/mynetwork/network-manager/people-follow/followers/), then click the bookmarklet. It will confirm before starting, show a live counter, and scroll to load more. Click the status badge to stop early.
+
+**[Bookmarklet](bookmarklets/linkedin-bulk-unfollow/source.min.js)** · **[Source](bookmarklets/linkedin-bulk-unfollow/source.js)**
