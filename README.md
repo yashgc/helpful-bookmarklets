@@ -26,4 +26,10 @@ Then click the bookmark on any relevant page to run it.
 
 ## Bookmarklets
 
-_No bookmarklets added yet._
+### 1. gsheet-download — Download Current Sheet as Excel
+
+Downloads the currently active sheet (tab) of a Google Spreadsheet as an `.xlsx` Excel file. Unlike the built-in download which exports the entire spreadsheet, this exports only the sheet you're viewing.
+
+**Usage:** Navigate to a Google Sheets tab you want to download, then click the bookmarklet. The `.xlsx` file will download automatically.
+
+**[Bookmarklet](bookmarklets/gsheet-download/source.min.js)** · **[Source](bookmarklets/gsheet-download/source.js)**
