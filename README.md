@@ -43,3 +43,13 @@ Automatically unfollows everyone you're following from your LinkedIn Followers p
 **Usage:** Go to your [LinkedIn Followers page](https://www.linkedin.com/mynetwork/network-manager/people-follow/followers/), then click the bookmarklet. It will confirm before starting, show a live counter, and scroll to load more. Click the status badge to stop early.
 
 **[Bookmarklet](bookmarklets/linkedin-bulk-unfollow/source.min.js)** · **[Source](bookmarklets/linkedin-bulk-unfollow/source.js)**
+
+---
+
+### 3. dom-eraser — Visually Remove Elements from Any Page
+
+Enters an eraser mode where hovering over any element highlights it with a red outline. Click the highlighted element to remove it from the page. When you're done, click the green "Done" button to exit eraser mode and browse the cleaned-up page normally.
+
+**Usage:** Click the bookmarklet on any page to activate eraser mode. Hover to highlight elements, click to remove them. Click "Done" in the top-right corner to finish.
+
+**[Bookmarklet](bookmarklets/dom-eraser/source.min.js)** · **[Source](bookmarklets/dom-eraser/source.js)**
