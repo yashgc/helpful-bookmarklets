@@ -1,4 +1,6 @@
 void (async function () {
+  // The page this bookmarklet runs on
+  const PAGE_URL = "https://www.linkedin.com/mynetwork/invitation-manager/received/";
   const STATUS_ID = "__linkedin-bulk-accept-status"; // marks a run in progress
   const DELAY = 1000; // base wait between accepts (ms)
   const JITTER = 500; // random extra wait so clicks aren't perfectly regular (ms)
@@ -53,9 +55,11 @@ void (async function () {
     return getAcceptButtons().length > before;
   }
 
-  // Only run on the LinkedIn Received Invitations page
-  if (!window.location.href.includes("linkedin.com/mynetwork/invitation-manager/received")) {
-    alert("This bookmarklet only works on the LinkedIn Received Invitations page.");
+  // Only run on the LinkedIn Received Invitations page — offer to go there from anywhere else
+  if (!window.location.href.startsWith(PAGE_URL)) {
+    if (confirm("This bookmarklet only works on the LinkedIn Received Invitations page. Go there now?")) {
+      window.location.href = PAGE_URL;
+    }
     return;
   }
 

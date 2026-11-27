@@ -34,3 +34,7 @@ helpful-bookmarklets/
 - Use `function name() {}` declarations for named helpers and arrow functions for inline callbacks (e.g. `.filter((el) => ...)`, `setTimeout(() => ..., ms)`).
 - Add clear, concise comments explaining the purpose of each logical block.
 - Handle edge cases gracefully (e.g., alert the user if the bookmarklet doesn't apply to the current page).
+
+## Commits
+
+- Commit messages are a single short title line (e.g. `Add dom-eraser bookmarklet`), with no description or body.

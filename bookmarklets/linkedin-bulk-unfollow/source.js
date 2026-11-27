@@ -1,4 +1,6 @@
 void (async function () {
+  // The page this bookmarklet runs on
+  const PAGE_URL = "https://www.linkedin.com/mynetwork/network-manager/people-follow/followers/";
   const STATUS_ID = "__linkedin-bulk-unfollow-status"; // marks a run in progress
   const DELAY = 1000; // base wait between unfollows (ms)
   const JITTER = 500; // random extra wait so clicks aren't perfectly regular (ms)
@@ -24,11 +26,11 @@ void (async function () {
     return Array.from(document.querySelectorAll(FOLLOWING_SELECTOR));
   }
 
-  // Only run on the LinkedIn Followers page
-  if (
-    !window.location.href.includes("linkedin.com/mynetwork/network-manager/people-follow/followers")
-  ) {
-    alert("This bookmarklet only works on the LinkedIn Followers page.");
+  // Only run on the LinkedIn Followers page — offer to go there from anywhere else
+  if (!window.location.href.startsWith(PAGE_URL)) {
+    if (confirm("This bookmarklet only works on the LinkedIn Followers page. Go there now?")) {
+      window.location.href = PAGE_URL;
+    }
     return;
   }
 

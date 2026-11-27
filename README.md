@@ -50,7 +50,7 @@ Downloads the currently active sheet (tab) of a Google Spreadsheet as an `.xlsx`
 
 Accepts all pending connection requests from your LinkedIn received invitations page, one at a time, and loads more as it goes. Requests that include a personal message are skipped, so you can read and reply to them yourself. They stay on the page after the run.
 
-**Usage:** Go to your [LinkedIn Received Invitations page](https://www.linkedin.com/mynetwork/invitation-manager/received/), then click the bookmarklet. It will confirm before starting, show a live counter, and load more invitations as it goes. Click the status badge to stop early.
+**Usage:** Go to your [LinkedIn Received Invitations page](https://www.linkedin.com/mynetwork/invitation-manager/received/), then click the bookmarklet. Clicked on any other page, it offers to take you there. It will confirm before starting, show a live counter, and load more invitations as it goes. Click the status badge to stop early.
 
 **[Bookmarklet](bookmarklets/linkedin-bulk-accept/source.min.js)** · **[Source](bookmarklets/linkedin-bulk-accept/source.js)**
 
@@ -60,6 +60,6 @@ Accepts all pending connection requests from your LinkedIn received invitations 
 
 Automatically unfollows everyone you're following from your LinkedIn Followers page. Useful for cleaning up auto-follows that happen when you accept connection requests, without affecting your explicit follows.
 
-**Usage:** Go to your [LinkedIn Followers page](https://www.linkedin.com/mynetwork/network-manager/people-follow/followers/), then click the bookmarklet. It will confirm before starting, show a live counter, and scroll to load more. Click the status badge to stop early.
+**Usage:** Go to your [LinkedIn Followers page](https://www.linkedin.com/mynetwork/network-manager/people-follow/followers/), then click the bookmarklet. Clicked on any other page, it offers to take you there. It will confirm before starting, show a live counter, and scroll to load more. Click the status badge to stop early.
 
 **[Bookmarklet](bookmarklets/linkedin-bulk-unfollow/source.min.js)** · **[Source](bookmarklets/linkedin-bulk-unfollow/source.js)**
