@@ -26,7 +26,17 @@ Then click the bookmark on any relevant page to run it.
 
 ## Bookmarklets
 
-### 1. gsheet-download — Download Current Sheet as Excel
+### dom-eraser — Visually Remove Elements from Any Page
+
+Enters an eraser mode where hovering over any element highlights it with a red outline. Click the highlighted element to remove it from the page. When you're done, click the green "Done" button to exit eraser mode and browse the cleaned-up page normally.
+
+**Usage:** Click the bookmarklet on any page to activate eraser mode. Hover to highlight elements, click to remove them. Click "Done" in the top-right corner to finish.
+
+**[Bookmarklet](bookmarklets/dom-eraser/source.min.js)** · **[Source](bookmarklets/dom-eraser/source.js)**
+
+---
+
+### gsheet-download — Download Current Sheet as Excel
 
 Downloads the currently active sheet (tab) of a Google Spreadsheet as an `.xlsx` Excel file. Unlike the built-in download which exports the entire spreadsheet, this exports only the sheet you're viewing.
 
@@ -36,20 +46,20 @@ Downloads the currently active sheet (tab) of a Google Spreadsheet as an `.xlsx`
 
 ---
 
-### 2. linkedin-bulk-unfollow — Bulk Unfollow on LinkedIn
+### linkedin-bulk-accept — Accept All Connection Requests on LinkedIn
+
+Accepts all pending connection requests from your LinkedIn received invitations page, one at a time, and loads more as it goes. Requests that include a personal message are skipped, so you can read and reply to them yourself. They stay on the page after the run.
+
+**Usage:** Go to your [LinkedIn Received Invitations page](https://www.linkedin.com/mynetwork/invitation-manager/received/), then click the bookmarklet. It will confirm before starting, show a live counter, and load more invitations as it goes. Click the status badge to stop early.
+
+**[Bookmarklet](bookmarklets/linkedin-bulk-accept/source.min.js)** · **[Source](bookmarklets/linkedin-bulk-accept/source.js)**
+
+---
+
+### linkedin-bulk-unfollow — Bulk Unfollow on LinkedIn
 
 Automatically unfollows everyone you're following from your LinkedIn Followers page. Useful for cleaning up auto-follows that happen when you accept connection requests, without affecting your explicit follows.
 
 **Usage:** Go to your [LinkedIn Followers page](https://www.linkedin.com/mynetwork/network-manager/people-follow/followers/), then click the bookmarklet. It will confirm before starting, show a live counter, and scroll to load more. Click the status badge to stop early.
 
 **[Bookmarklet](bookmarklets/linkedin-bulk-unfollow/source.min.js)** · **[Source](bookmarklets/linkedin-bulk-unfollow/source.js)**
-
----
-
-### 3. dom-eraser — Visually Remove Elements from Any Page
-
-Enters an eraser mode where hovering over any element highlights it with a red outline. Click the highlighted element to remove it from the page. When you're done, click the green "Done" button to exit eraser mode and browse the cleaned-up page normally.
-
-**Usage:** Click the bookmarklet on any page to activate eraser mode. Hover to highlight elements, click to remove them. Click "Done" in the top-right corner to finish.
-
-**[Bookmarklet](bookmarklets/dom-eraser/source.min.js)** · **[Source](bookmarklets/dom-eraser/source.js)**

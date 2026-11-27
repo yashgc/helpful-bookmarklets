@@ -30,5 +30,7 @@ helpful-bookmarklets/
 
 - Use vanilla JavaScript only (no dependencies).
 - Wrap all bookmarklet code in an IIFE to avoid polluting the global scope.
+- Declare constants (delays, selectors, element IDs) in `UPPER_CASE` at the top of the IIFE, before any helpers or logic, so they're easy to find and tweak.
+- Use `function name() {}` declarations for named helpers and arrow functions for inline callbacks (e.g. `.filter((el) => ...)`, `setTimeout(() => ..., ms)`).
 - Add clear, concise comments explaining the purpose of each logical block.
 - Handle edge cases gracefully (e.g., alert the user if the bookmarklet doesn't apply to the current page).
