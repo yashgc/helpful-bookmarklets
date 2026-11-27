@@ -37,4 +37,4 @@ helpful-bookmarklets/
 
 ## Commits
 
-- Commit messages are a single short title line (e.g. `Add dom-eraser bookmarklet`), with no description or body.
+- Commit messages are a single short title line (e.g. `Add dom-eraser bookmarklet`). Add a short description (a sentence or two) only when the title doesn't make clear *why* the change was made.

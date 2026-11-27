@@ -70,6 +70,16 @@ void (async function () {
     // No visible "Following" buttons — scroll to load more. This page scrolls the
     // window itself and loads 10 more followers each time it reaches the bottom.
     if (buttons.length === 0) {
+      // LinkedIn only loads more followers when it sees the page scrolled to the bottom,
+      // and Chrome stops telling a hidden page about scrolling (tab in the background,
+      // window minimized or fully covered). So while the page is hidden, wait until you
+      // come back.
+      if (document.hidden) {
+        await new Promise((resolve) =>
+          document.addEventListener("visibilitychange", resolve, { once: true })
+        );
+      }
+
       const prevHeight = document.documentElement.scrollHeight;
       window.scrollTo(0, document.documentElement.scrollHeight);
       await wait(SCROLL_WAIT);

@@ -48,6 +48,16 @@ void (async function () {
   // The invitation list scrolls inside <main> (not the window) and loads 10 more
   // invitations each time it reaches the bottom. Resolves to true if any loaded.
   async function loadMore() {
+    // LinkedIn only loads more invitations when it sees the list scrolled to the bottom,
+    // and Chrome stops telling a hidden page about scrolling (tab in the background,
+    // window minimized or fully covered). So while the page is hidden, wait until you
+    // come back.
+    if (document.hidden) {
+      await new Promise((resolve) =>
+        document.addEventListener("visibilitychange", resolve, { once: true })
+      );
+    }
+
     const main = document.querySelector("main");
     const before = getAcceptButtons().length;
     main.scrollTop = main.scrollHeight;
